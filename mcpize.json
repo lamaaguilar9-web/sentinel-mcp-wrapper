@@ -1,7 +1,7 @@
 {
   "name": "sentinel-fleet-defi-mcp",
-  "version": "1.0.0",
-  "description": "Sentinel Fleet Technologies DeFi Security & Invariant MCP Server (Base Mainnet).",
+  "version": "2.3.0",
+  "description": "Sentinel Fleet Multi-Chain DeFi Security MCP (26 read-only tools: 4 Base tools via API key/x402 + 22 Guardian, Solana, Ethereum & Arbitrum tools via strict x402-only).",
   "runtime": "docker",
   "dockerfile": "Dockerfile",
   "port": 8080,
@@ -13,12 +13,32 @@
   },
   "env": {
     "SENTINEL_GATEWAY_URL": {
-      "description": "Upstream Sentinel Fleet gateway URL",
+      "description": "Upstream Sentinel Base Universal Gateway URL (:5061)",
       "default": "https://api.sentinelfleet.tech",
       "required": false
     },
+    "SENTINEL_GUARDIAN_URL": {
+      "description": "Upstream Sentinel Guardian URL (:5062, strict x402-only)",
+      "default": "https://guardian.sentinelfleet.tech",
+      "required": false
+    },
+    "SENTINEL_SOLANA_URL": {
+      "description": "Upstream Sentinel Solana Guard URL (:5063, strict x402-only)",
+      "default": "https://solana.sentinelfleet.tech",
+      "required": false
+    },
+    "SENTINEL_ETH_URL": {
+      "description": "Upstream Sentinel Ethereum Guard URL (:5064, strict x402-only)",
+      "default": "https://eth.sentinelfleet.tech",
+      "required": false
+    },
+    "SENTINEL_ARB_URL": {
+      "description": "Upstream Sentinel Arbitrum Guard URL (:5065, strict x402-only)",
+      "default": "https://arb.sentinelfleet.tech",
+      "required": false
+    },
     "SENTINEL_API_KEY": {
-      "description": "Internal subscriber/platform Bearer key for Sentinel Fleet gateway",
+      "description": "Platform Bearer key for the 4 Base Gateway (:5061) tools ONLY. Never used on :5062-:5065 x402-only tools.",
       "required": true,
       "secret": true
     }
