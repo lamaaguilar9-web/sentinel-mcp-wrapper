@@ -1,6 +1,7 @@
 # Sentinel Fleet — Multi-Chain MCP Wrapper (MIT)
 
 [![mcptry](https://mcptry.com/badge/io.github.lamaaguilar9-web/sentinel-mcp-wrapper)](https://mcptry.com/servers/io.github.lamaaguilar9-web/sentinel-mcp-wrapper)
+[[https://github.com/lamaaguilar9-web/sentinel-mcp-wrapper/actions/workflows/pqc-audit.yml/badge.svg]](https://github.com/lamaaguilar9-web/sentinel-mcp-wrapper/actions/workflows/pqc-audit.yml)
 
 Lightweight public Model Context Protocol (MCP) wrapper for [Sentinel Fleet Technologies](https://sentinelfleet.tech) across **Base**, **Guardian**, **Solana**, **Ethereum**, and **Arbitrum**, ready for **Apify**, **MCPize**, and direct **x402** MCP clients.
 
