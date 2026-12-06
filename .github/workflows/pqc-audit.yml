@@ -1,0 +1,21 @@
+name: PQC Readiness Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  security-events: write
+  pull-requests: write
+
+jobs:
+  pqc-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lamaaguilar9-web/pqc-audit@v0.1.0
+        with:
+          path: "."
+          fail-on-grade: "none"
